@@ -1,0 +1,19 @@
+{
+  "name": "sqlite-nodejs-intro",
+  "version": "1.0.0",
+  "description": "A simple introduction to using SQLite in Node.js",
+  "main": "animals.js",
+  "scripts": {
+    "start": "node animals.js"
+  },
+  "keywords": [
+    "sqlite",
+    "nodejs",
+    "database"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
